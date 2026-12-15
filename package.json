@@ -17,5 +17,10 @@
   "bugs": {
     "url": "https://github.com/abangmawar1234-a11y/CashFlow-app/issues"
   },
-  "homepage": "https://github.com/abangmawar1234-a11y/CashFlow-app#readme"
+  "homepage": "https://github.com/abangmawar1234-a11y/CashFlow-app#readme",
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/cli": "^9.2.0",
+    "@capacitor/core": "^9.2.0"
+  }
 }
